@@ -28,7 +28,7 @@ COPY system_files /system_files
 # Base Image - Fedora Atomic with no desktop environment.
 # NOTE: finpilot's template comments name `base-main`, which does not exist on
 # quay.io. The correct no-desktop Fedora Atomic base is `base-atomic`.
-FROM quay.io/fedora-ostree-desktops/base-atomic:43@sha256:b9b263495cbcda857fa5b490138bde6dc15413d1d0ab873d49e8e91e3ce42623
+FROM quay.io/fedora-ostree-desktops/base-atomic:43@sha256:5b9e079f89ce77003bc14c8e03ab978165c2e6e4319b237f176af564a0e7d580
 
 # Image identity - consumed by build/00-image-info.sh
 ARG IMAGE_NAME="nova-stream"
