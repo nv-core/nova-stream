@@ -14,7 +14,7 @@ FROM scratch AS ctx
 COPY build /build
 COPY system_files /system_files
 
-FROM quay.io/fedora-ostree-desktops/base-atomic:44@sha256:c890295fb63774ae58dc995bbafa36bda311cd18cb6f6fd60283db568ed5eb12
+FROM quay.io/fedora-ostree-desktops/base-atomic:44@sha256:7fec3f3684f109509f8946cd2e3d1d79a1a0dcb9fd18fd55782ed02d979cba54
 
 ARG IMAGE_NAME="nova-stream"
 ARG IMAGE_VENDOR="nv-core"
